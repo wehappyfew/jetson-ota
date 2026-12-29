@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="406" viewBox="0 0 920 406" font-family="monospace">
+<rect width="920" height="406" fill="#0d1117"/>
+<text x="30" y="38" fill="#e6edf3" font-size="16" font-weight="bold">jetson-ota verify — real output, Jetson Orin Nano, 2026-12-28</text>
+<text x="30" y="75" fill="#79c0ff" font-size="14" opacity="0">$ ./scripts/verify.sh<animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="99" fill="#8b949e" font-size="14" opacity="0">== happy path: install 1.0.0, update to 2.0.0 ==<animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="123" fill="#3fb950" font-size="14" opacity="0">PASS: v1.0.0 active via proxy<animate attributeName="opacity" from="0" to="1" begin="0.70s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="147" fill="#3fb950" font-size="14" opacity="0">PASS: v2.0.0 active after OTA update<animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="171" fill="#3fb950" font-size="14" opacity="0">PASS: manual rollback to 1.0.0<animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="195" fill="#8b949e" font-size="14" opacity="0">== failure 1: tampered bundle rejected ==<animate attributeName="opacity" from="0" to="1" begin="1.75s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="219" fill="#3fb950" font-size="14" opacity="0">PASS: tamper rejection in audit log<animate attributeName="opacity" from="0" to="1" begin="2.10s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="243" fill="#8b949e" font-size="14" opacity="0">== failure 2: unhealthy release auto-rolls-back ==<animate attributeName="opacity" from="0" to="1" begin="2.45s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="267" fill="#3fb950" font-size="14" opacity="0">PASS: still on 2.0.0 after broken release<animate attributeName="opacity" from="0" to="1" begin="2.80s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="291" fill="#8b949e" font-size="14" opacity="0">== failure 3: interrupted update recovers ==<animate attributeName="opacity" from="0" to="1" begin="3.15s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="315" fill="#3fb950" font-size="14" opacity="0">PASS: agent recovered, still serving 2.0.0<animate attributeName="opacity" from="0" to="1" begin="3.50s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="339" fill="#e6edf3" font-size="14" opacity="0">RESULT: 13 passed, 0 failed<animate attributeName="opacity" from="0" to="1" begin="3.85s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="363" fill="#79c0ff" font-size="14" opacity="0">$ curl -s http://127.0.0.1:18080/status<animate attributeName="opacity" from="0" to="1" begin="4.20s" dur="0.2s" fill="freeze"/></text>
+<text x="30" y="387" fill="#e6edf3" font-size="14" opacity="0">{"active_version": "2.0.0", "healthy": true, ...}<animate attributeName="opacity" from="0" to="1" begin="4.55s" dur="0.2s" fill="freeze"/></text>
+</svg>
