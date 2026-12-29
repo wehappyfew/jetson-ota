@@ -1,0 +1,10 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY main.py .
+RUN chmod 644 main.py
+ARG APP_VERSION=0.0.0
+ARG APP_HEALTHY=1
+ENV APP_VERSION=$APP_VERSION APP_HEALTHY=$APP_HEALTHY
+EXPOSE 8000
+USER nobody
+CMD ["python3", "main.py"]
