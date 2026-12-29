@@ -1,0 +1,18 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shellcheck scripts
+        run: shellcheck scripts/*.sh
+      - name: Python compile + unit tests
+        run: |
+          python3 -m py_compile agent/ota_agent.py demo-app/main.py
+          pip install --quiet pytest
+          python3 -m pytest tests/ -q
