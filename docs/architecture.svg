@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="monospace">
+<rect width="920" height="420" fill="#0d1117"/>
+<text x="30" y="40" fill="#e6edf3" font-size="20" font-weight="bold">jetson-ota — signed, rollback-safe updates</text>
+<g font-size="13">
+<rect x="30" y="70" width="250" height="150" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="50" y="100" fill="#79c0ff">build (connected)</text>
+<text x="50" y="130" fill="#e6edf3">docker build + push</text>
+<text x="50" y="155" fill="#e6edf3">cosign sign image</text>
+<text x="50" y="180" fill="#e6edf3">Syft SBOM + attest</text>
+<text x="50" y="205" fill="#e6edf3">bundle.tar.zst + sha256 + sig</text>
+<rect x="340" y="70" width="250" height="150" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="360" y="100" fill="#79c0ff">transport (untrusted)</text>
+<text x="360" y="130" fill="#e6edf3">USB / scp / local network</text>
+<text x="360" y="155" fill="#e6edf3">intermittent link OK</text>
+<text x="360" y="180" fill="#f85149">tampered → rejected</text>
+<text x="360" y="205" fill="#e6edf3">authenticity = signature</text>
+<rect x="650" y="70" width="240" height="150" rx="8" fill="#161b22" stroke="#3fb950"/>
+<text x="670" y="100" fill="#79c0ff">agent (device)</text>
+<text x="670" y="130" fill="#e6edf3">verify sha256 + cosign</text>
+<text x="670" y="155" fill="#e6edf3">stage inactive slot</text>
+<text x="670" y="180" fill="#e6edf3">health gate → switch</text>
+<text x="670" y="205" fill="#f85149">fail → auto-rollback</text>
+<text x="290" y="150" fill="#e6edf3" font-size="20">→</text>
+<text x="600" y="150" fill="#e6edf3" font-size="20">→</text>
+<rect x="180" y="270" width="260" height="100" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="200" y="300" fill="#79c0ff">slot A :18081</text>
+<text x="200" y="330" fill="#e6edf3">ota-demo v1 (previous)</text>
+<text x="200" y="352" fill="#8b949e">kept for instant rollback</text>
+<rect x="480" y="270" width="260" height="100" rx="8" fill="#161b22" stroke="#3fb950"/>
+<text x="500" y="300" fill="#79c0ff">slot B :18082</text>
+<text x="500" y="330" fill="#e6edf3">ota-demo v2 (active)</text>
+<text x="500" y="352" fill="#8b949e">proxy :18080 → active slot</text>
+<text x="30" y="405" fill="#8b949e" font-size="12">append-only audit log · atomic state · startup recovery · container-level, single device</text>
+</g></svg>
